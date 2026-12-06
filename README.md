@@ -1,7 +1,7 @@
 # Alexis Clay Drain
 👋 Hello, I'm a software engineer building cross-platform apps, browser extensions, and web games. I'm a Lead Unity Developer at Trimond Studios (*Life Death Exit*, Steam + console).
 
-🌱 I have worked in tech since I was in middle school. Made 20 Unity web games, 2 VR games, and 2 Steam games.
+🌱 I have worked in tech since I was in high school. Made 20 Unity web games, 2 VR games, and 2 Steam games.
 
 💼 Open to software engineering roles (Python, React Native, TypeScript).
 
