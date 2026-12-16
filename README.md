@@ -24,5 +24,6 @@
 </a>
 
 # Bonus:
+- I created two proof-of-concept apps for a hackathon: a [LeetCode tutor](https://github.com/AlexisDrain/pattern-coach) and a [calendar conflict issue raiser.](https://github.com/AlexisDrain/chief-of-staff-agent)
 - [Kickstarter Success or Fail,](https://github.com/AlexisDrain/Kickstarter-Success-or-Fail) a JavaScript web game where you swipe to guess a Kickstarter project's final raised money.
 - Various fonts and game development tools for Arabic game localization at [my itch page.](https://alexclay.itch.io/)
